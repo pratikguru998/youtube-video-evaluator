@@ -1,0 +1,67 @@
+---
+title: How it works
+description: How the YouTube Video Evaluator scores a video.
+---
+
+import LensTable from '@site/src/components/evaluator/LensTable.js';
+import WeightTable from '@site/src/components/evaluator/WeightTable.js';
+
+# How it works
+
+## A good 20-minute routine
+
+1. **Scorecard:** score the idea before you write anything. Leave what you do not know as **?**.
+2. **Title & thumbnail:** write three versions. If none is interesting, stop here and change the idea.
+3. **Hook & script:** paste your opening and check it against the title.
+4. **Report:** fix the weakest link, then film.
+5. **After publishing:** enter your real numbers and see which step broke.
+
+## Scoring
+
+Each criterion is scored 1 to 5, and 5 is always good. Tick **evidence** only when you have checked, not when you feel confident.
+
+Each section score is a weighted average of its criteria. The overall score is a weighted average of the sections. Unscored items are ignored. ★ marks critical criteria.
+
+<WeightTable />
+
+The weights are a judgement, because YouTube does not publish its own. Topic, click and watch are weighted equally, since a video needs all three.
+
+## Verdict
+
+You need at least 5 scores to get a verdict. It is marked provisional until 60% of criteria are scored.
+
+| Overall | Verdict |
+|---|---|
+| 4.0 and above | **Make it** |
+| 3.3 to 3.9 | **Promising: fix the weakest link** |
+| 2.5 to 3.2 | **Rework before filming** |
+| Below 2.5 | **Drop it or find a new angle** |
+
+If any **critical** criterion scores 1 or 2, the verdict cannot be better than *Rework*. A great script cannot rescue a title nobody clicks.
+
+## Four perspectives
+
+The same scores, weighted for different questions. Large gaps are useful: a video can be great for your reputation and weak for recommendations.
+
+<LensTable />
+
+## Text checks
+
+The title and script checks are simple rules. Several follow YouTube's [title and thumbnail tips](https://support.google.com/youtube/answer/12340300), such as putting important words first, moving episode numbers to the end and limiting capitals. Others are rules of thumb: 60 characters, 5 thumbnail words and 28-word sentences. They are written for English and never change your score.
+
+## After publishing
+
+The diagnosis reads your numbers in viewer order and names the first step that looks weak.
+
+| What you see | Likely cause |
+|---|---|
+| Low click-through rate | Title, thumbnail or topic |
+| Good clicks, weak first 30 seconds | The opening does not match the promise |
+| Good opening, low average % viewed | The middle drags |
+| All healthy, few views | Topic interest, competition or season |
+
+Enter your usual numbers if you have them. With them, "weak" means more than 10% below your own norm. Without them, the tool uses YouTube's published ranges.
+
+## Privacy
+
+Everything is saved in your browser. There is no account, tracking or server. Thumbnail images are shrunk and stored on your device. A share link carries your scores, notes and titles inside the link itself, but leaves out your script, images and results.
